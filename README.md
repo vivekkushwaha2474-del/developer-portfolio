@@ -1,6 +1,6 @@
 cat > README.md << 'RDEOF'
 
-# [Your Full Name] — Developer Portfolio
+# Vivek Maurya — Developer Portfolio
 
 > B.Tech CSE Student | K.R. Mangalam University, Gurugram | Batch 2024-28
 
